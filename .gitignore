@@ -1,0 +1,16 @@
+# 数据（体积大，按 README 自行下载）
+data/raw/
+data/*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# 论文产物（体积大，本地生成即可）
+paper/*.pdf
+
+# 系统
+.DS_Store
+Thumbs.db
